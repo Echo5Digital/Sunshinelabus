@@ -1,5 +1,15 @@
 export const BLOG_POSTS = [
   {
+    title: "Where to Get Functional Medicine Blood Work Done Near Trinity, FL",
+    slug: "where-to-get-functional-medicine-blood-work-done-near-trinity-fl",
+    excerpt: "Need functional medicine blood work in Trinity, FL? Sunshine Clinical Lab offers in-lab and home draws, insurance and self-pay options. Call (727) 233-5223.",
+    image: "/images/blog/where-to-get-functional-medicine-blood-work-done-near-trinity-fl/functional-medicine-blood-work-trinity-fl.jpg",
+    category: "blog",
+    author: "Author",
+    readTime: "5 min",
+    date: "December 3, 2026",
+  },
+  {
     title: "Choosing a Functional Medicine Provider Near Trinity: Important Questions to Ask",
     slug: "choosing-a-functional-medicine-provider-near-trinity-important-questions-to-ask",
     excerpt: "Choosing a functional medicine provider near Trinity? Learn the key questions to ask and how Sunshine Clinical Lab supports your provider-ordered blood work.",
